@@ -1,0 +1,27 @@
+{
+  "performance": {
+    "runtime_seconds": 126.93,
+    "total_frames": 3372,
+    "average_cpu_percent": 47.05,
+    "average_ram_mb": 194.4,
+    "peak_ram_mb": 317.3,
+    "average_fps": 29.89,
+    "average_processing_ms": 3.76
+  },
+  "sampling": {
+    "total_frames": 3372,
+    "sent_frames": 36,
+    "skipped_frames": 3336,
+    "reduction": 98.93238434163702
+  },
+  "vlm": {
+    "total_requests": 36,
+    "successful_requests": 0,
+    "failed_requests": 0,
+    "mock_requests": 36,
+    "last_latency": 7.499475032091141e-07
+  },
+  "actual_requests": 36,
+  "busy_skips": 0,
+  "final_mode": "adaptive"
+}

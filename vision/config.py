@@ -1,0 +1,20 @@
+CAMERA_INDEX = 0
+
+FRAME_WIDTH = 640
+FRAME_HEIGHT = 480
+TARGET_FPS = 15
+
+WINDOW_NAME = "BabyGuard - Live Monitor"
+
+# VLM Configuration
+VLM_API_URL = "http://127.0.0.1:8000/analyze"
+VLM_TIMEOUT = 15
+JPEG_QUALITY = 80
+MOCK_VLM = True
+
+# Adaptive processing
+DAY_BRIGHTNESS_THRESHOLD = 60
+
+# Monitoring configuration
+MIN_ANALYSIS_INTERVAL = 1.0
+MAX_ANALYSIS_INTERVAL = 5.0
